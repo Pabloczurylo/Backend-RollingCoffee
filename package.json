@@ -1,0 +1,13 @@
+{
+  "name": "backendrollingcoffee",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [],
+  "author": "Czurylo Pablo",
+  "license": "ISC",
+  "description": "Backend de Rolling Coffee"
+}
