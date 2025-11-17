@@ -1,1 +1,1 @@
-console.log("Hola Mundo y aguante Bocaa")
+console.log("Hola Mundo")
